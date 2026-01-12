@@ -1,0 +1,127 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="74EE4DB7-9839-8401-E5A1-89DF68784035" name="Secretaria">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-11 22:42:26 UTC</createdTime>
+<ownerDesignName>Taller 1</ownerDesignName>
+<engineerTo>
+<item key="FD1DB3A0-2DE5-5A0A-B160-0D8D57AA24E3" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="CedulaS" id="3617A740-F52A-43AB-9E9C-9299D5AD92FF">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-11 22:42:43 UTC</createdTime>
+<ownerDesignName>Taller 1</ownerDesignName>
+<engineerTo>
+<item key="FD1DB3A0-2DE5-5A0A-B160-0D8D57AA24E3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nombre" id="A2A81A6F-0BD1-1538-BE21-14BA6D9A9253">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-11 22:43:04 UTC</createdTime>
+<ownerDesignName>Taller 1</ownerDesignName>
+<engineerTo>
+<item key="FD1DB3A0-2DE5-5A0A-B160-0D8D57AA24E3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Apellido" id="43AFF176-C018-0A92-2FAF-A9F7249B0A96">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-11 22:43:31 UTC</createdTime>
+<ownerDesignName>Taller 1</ownerDesignName>
+<engineerTo>
+<item key="FD1DB3A0-2DE5-5A0A-B160-0D8D57AA24E3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Descripcion" id="B2AA435D-DA6C-CE88-19E8-60F125ABBCAD">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-11 22:44:08 UTC</createdTime>
+<ownerDesignName>Taller 1</ownerDesignName>
+<engineerTo>
+<item key="FD1DB3A0-2DE5-5A0A-B160-0D8D57AA24E3" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Celular" id="8E28C737-0C6A-733F-DCFD-88DC1EAB5C5F">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-11 22:44:26 UTC</createdTime>
+<ownerDesignName>Taller 1</ownerDesignName>
+<engineerTo>
+<item key="FD1DB3A0-2DE5-5A0A-B160-0D8D57AA24E3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Nacionalidad" id="64F3FEF8-2FD8-7035-0AE3-1D97766F853B">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-11 22:44:39 UTC</createdTime>
+<ownerDesignName>Taller 1</ownerDesignName>
+<engineerTo>
+<item key="FD1DB3A0-2DE5-5A0A-B160-0D8D57AA24E3" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Ciudad" id="B646AA2C-3B8D-5435-4ADB-DA904D54BC55">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-11 22:45:02 UTC</createdTime>
+<ownerDesignName>Taller 1</ownerDesignName>
+<engineerTo>
+<item key="FD1DB3A0-2DE5-5A0A-B160-0D8D57AA24E3" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="FD11939B-7944-0897-3773-399831EA4712" name="Secretaria PK">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-11 22:43:02 UTC</createdTime>
+<ownerDesignName>Taller 1</ownerDesignName>
+<engineerTo>
+<item key="FD1DB3A0-2DE5-5A0A-B160-0D8D57AA24E3" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>3617A740-F52A-43AB-9E9C-9299D5AD92FF</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

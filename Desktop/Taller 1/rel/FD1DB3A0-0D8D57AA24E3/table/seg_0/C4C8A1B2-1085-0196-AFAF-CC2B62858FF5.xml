@@ -1,0 +1,88 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C4C8A1B2-1085-0196-AFAF-CC2B62858FF5" name="Marca">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>3C756273-51F8-27FC-F9A9-F757F908FDA2</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="MarcaID" id="46670DE6-41BA-4D8F-89FD-E0FB2F814951">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>23F8C834-615E-9B2F-69BB-FCB3171F940F</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Marca" id="34C14D0A-2770-CF7C-6419-AAB93C61C2D9">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>321DDB39-6502-F160-0581-1F54B91798AA</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Vehiculo_PlacaMatricula" id="A3BF08D7-2DD7-CD6D-7301-4C4A9455D38B">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>4208266E-50E1-DD01-9F89-FE574AD188C4</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5DE4587E-8F3B-B6EA-3816-AFF84D437042" referredColumn="A853BE2A-C7D0-907E-9AE1-1E65D20134B0"/>
+</associations>
+</Column>
+<Column name="Marca_ID" id="184795F2-0DD0-C370-9E82-888E1502A494">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<ownerDesignName>Taller 1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<isSurrogateColumn>true</isSurrogateColumn>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6478F550-6222-5B01-6F52-001B412826DF" name="Marca_PK">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<ownerDesignName>Taller 1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<indexColumnUsage>
+<colUsage columnID="184795F2-0DD0-C370-9E82-888E1502A494"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E52351C6-2ED7-2992-4228-FC6EAB20CC3F" name="Marca_Vehiculo_FK">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>FCB19718-4D93-ED5C-2E5C-2B0EC9F7FCE1</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A3BF08D7-2DD7-CD6D-7301-4C4A9455D38B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

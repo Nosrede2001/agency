@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="FF5B79CE-34B8-C298-38B8-AA069B658915" containerWithKeyObject="F05BDE66-C50C-8816-7543-3C0BAB8EF4B4" localFKIndex="021CEBB8-63E0-27C5-AA66-711CD58441F8" name="Cliente_Secretaria_FK">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>CA3D64A4-5EC1-A540-035A-36190D586D7F</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<referredTableLongName>Secretaria</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>A609B807-F36C-0D2F-9287-4E571A3F7BD1</referredTableID>
+<keyObject>8F73A0E5-4185-02E2-00E0-D3353D38C57F</keyObject>
+<referredKeyID>8F73A0E5-4185-02E2-00E0-D3353D38C57F</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CedulaS</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

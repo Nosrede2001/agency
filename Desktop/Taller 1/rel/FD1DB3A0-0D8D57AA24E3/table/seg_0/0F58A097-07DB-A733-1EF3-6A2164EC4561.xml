@@ -1,0 +1,119 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0F58A097-07DB-A733-1EF3-6A2164EC4561" name="Vehiculo">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>C5EF4566-A9DC-748B-D2F8-7569958EC842</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="PlacaMatricula" id="A853BE2A-C7D0-907E-9AE1-1E65D20134B0">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>727F1EAD-45E0-B86B-6A92-31BC72FC42DC</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>10 CHAR</dataTypeSize>
+<ownDataTypeParameters>10 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Color" id="1DDD0363-5651-5B34-9D60-939DD5EDCCB9">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>620CD8B9-9EC3-302F-D318-897A607EEED7</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Descripcion" id="BA327D4F-4DE4-D901-F251-FC6959B52737">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>E5365A1E-CD35-8F72-5362-1B930A7FCE31</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Tamaño" id="5FB82977-5A68-58D4-2A1A-A89F60C0C0ED">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>3400F047-85EA-A985-EC06-976DA3FE5B14</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Cliente_Cedula" id="4EFA5FB2-7EA2-84EC-B37E-AC2EE86261D8">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>33516BFD-A723-D932-0E45-24935989411C</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E784D62A-7D28-43F9-E992-7B646CA3CFE2" referredColumn="80BC6CC7-47E5-E9E6-DE07-3014EDCCA4BD"/>
+</associations>
+</Column>
+<Column name="Cliente_EmpresaID" id="CFAF05D0-07CB-1986-6C2A-80B65F871370">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>AABF4B81-4F36-F0C1-DE78-DF4ED5CC1B7C</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E784D62A-7D28-43F9-E992-7B646CA3CFE2" referredColumn="B2C529CF-D0EB-E790-1A76-796FEECEECA9"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="54CC31C4-3F5D-B897-B60A-1B0BA739BE06" name="Vehiculo_PK">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>DC916758-16C5-0338-5700-B020454FB090</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A853BE2A-C7D0-907E-9AE1-1E65D20134B0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F0A3754E-FEFB-E8EB-18F4-1DA6893F9EE7" name="Vehiculo_Cliente_FK">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>E568A111-36A2-9308-F41B-995A2C4955FB</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4EFA5FB2-7EA2-84EC-B37E-AC2EE86261D8"/>
+<colUsage columnID="CFAF05D0-07CB-1986-6C2A-80B65F871370"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

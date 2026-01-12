@@ -1,0 +1,134 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="FB6DB6BB-9F81-B3DC-D240-DA402EA0D780" name="OrdenDetalle">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>AB04E9F9-BE1C-E143-AF15-643861FDE21B</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="PrecioUnitario" id="48565D73-9224-8392-4549-9D1C71393C6C">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>A07BE833-775D-EEEF-09AA-02B2F50D5D57</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Cantidad" id="3F9BC04E-BB5D-C42D-E4FF-69A9FF43A938">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>B6C686B1-1C88-E948-9635-96F29074510B</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Descuento" id="B5A16F91-C2AC-B2D7-A125-838C2234A235">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>2954C1D0-8428-B306-C190-725ED0E71CA5</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RegistroPedidos_PedidoID" id="FAE394AE-ACA9-81A4-AC93-B9AC21E575E2">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>5177E436-20BE-55F9-518C-D1DED6655A4E</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D6EFD99E-6F80-F885-FE1D-CCC76C47AF64" referredColumn="5F01945D-37CB-418E-6D45-CDFCC8BCC134"/>
+</associations>
+</Column>
+<Column name="RegistroPedidos_Secretaria_CedulaS" id="72C4B1A1-0509-2039-B5E1-BF04B087F418">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>AA4CC27B-F904-9BC4-6732-BB3B5B3FCDFA</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D6EFD99E-6F80-F885-FE1D-CCC76C47AF64" referredColumn="B2220E3A-E07E-919A-CCB2-E728965728AB"/>
+</associations>
+</Column>
+<Column name="Productos_ProductoID" id="1B6CFE8F-16BA-6451-27FD-D0A5C9428EC9">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>C7452841-C62D-2940-C98C-61A661E2DC87</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT027</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="21E946A1-8EC5-2F5F-128C-6E4059106F62" referredColumn="1F192500-56DA-F008-6B40-379A9CEF6F22"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="860BCFA8-849D-1A13-6CFF-6181BD071734" name="OrdenDetalle_PK">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>C54AED6E-8716-D23F-9203-7EE040BF073C</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FAE394AE-ACA9-81A4-AC93-B9AC21E575E2"/>
+<colUsage columnID="72C4B1A1-0509-2039-B5E1-BF04B087F418"/>
+<colUsage columnID="1B6CFE8F-16BA-6451-27FD-D0A5C9428EC9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E5A58C30-E51D-180F-F6D5-1946268218AB" name="OrdenDetalle_RegistroPedidos_FK">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>7D6FA150-0BCD-17C5-04D5-09B83D128E6D</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FAE394AE-ACA9-81A4-AC93-B9AC21E575E2"/>
+<colUsage columnID="72C4B1A1-0509-2039-B5E1-BF04B087F418"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="CDE2A964-7E72-3F5A-D416-711B1C0497B5" name="OrdenDetalle_Productos_FK">
+<createdBy>USER</createdBy>
+<createdTime>2026-01-12 01:38:45 UTC</createdTime>
+<generatorID>E0DA5AC4-2BEF-1D74-015B-1C84B73FD720</generatorID>
+<ownerDesignName>Taller 1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1B6CFE8F-16BA-6451-27FD-D0A5C9428EC9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
